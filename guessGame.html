@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function Game() {
+        let random = Math.floor(Math.random() * 100) + 1; let guess;
+        let attempts = 0;
+        do {
+            guess = parseInt(prompt("guess a number from 0 to 100:"));
+            attempts++;
+            if (guess > random) {
+                alert("Too high!");
+
+            }
+            else if (guess < random) {
+                alert("Too low!");
+
+            }
+            else if (guess > 100) {
+                alert("Enter the number within 100");
+
+            }
+            else if (guess === random) {
+                alert("🥳🥳🥳thats the right guess," + attempts + "  attempts are taken ");
+
+            }
+            else {
+                alert("Enter a number!!!");
+            }
+        } while (guess !== random)
+        let playagain = confirm("guess a number from 0 to 100:");
+        if (playagain) {
+            Game();
+        }
+        else {
+            alert("Cancelling the Game.... Loser");
+        }
+    }
+    Game();
+
+
+</script>
+
+<body>
+
+</body>
+
+</html>

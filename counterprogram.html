@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body><center>
+<h2 id="counter">0</h2>
+<button onclick="update(1)" class="btn btn-plus">+</button>
+<button onclick="update(-1)" class="btn btn-minus">-</button>
+    <script>
+        let count=0;
+        function update(value){
+            count+=value;
+            document.getElementById("counter").textContent=count;
+        }
+    </script>
+    <style>
+       body {
+            font-size: 40px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            padding: 50px;
+        }
+        
+        #counter {
+            margin: 20px 0;
+            color: #333;
+        }
+        
+        .btn {
+            font-size: 30px;
+            padding: 10px 20px;
+            margin: 0 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        
+        .btn-plus {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        .btn-plus:hover {
+            background-color: #1ac4da;
+        }
+        
+        .btn-minus {
+            background-color: #f44336;
+            color: white;
+        }
+        
+        .btn-minus:hover {
+            background-color: #1c49bc;
+        }
+    </style>
+</center>
+</body>
+</html>

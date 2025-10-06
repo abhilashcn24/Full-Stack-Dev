@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    const username="abhi";
+    const password="abhi";
+    function login(){
+        const Username=prompt("Enter the user name ");
+        const Password = prompt("Enter the Password ");
+        if(Username===username && Password===password)
+        {
+            alert("Login successfull! welcome,"+username+" !");
+        }
+        else{
+            const tryagain=confirm("Incorrect Login credentials, would you like to try again");
+            if(tryagain){
+                login();
+            }
+            else{
+                alert("cancelling your request");
+            }
+        }
+        
+    }
+    login();
+</script>
+<body>
+    
+</body>
+</html>

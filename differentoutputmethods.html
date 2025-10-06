@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="InnerHTML">this is Inner HTML Printing</p>
+    <p id="promptDemo"></p>
+    <p id="confirmDemo"></p>
+    <script>
+        console.log("hello123");
+        console.error("this is an error");
+        console.warn("waring message ");
+        alert("message is alerting");
+        document.write("this is the first message");
+        document.getElementById("InnerHTML").innerHTML="hello this is INner HTML";
+        let name=prompt("Enter ur name");
+        document.getElementById("promptDemo").innerHTML="inner html 2";
+        let result=confirm("do u want to continue");
+        document.getElementById("confirmDemo").innerHTML="confirm the message"+name;
+    </script>
+</body>
+</html>
