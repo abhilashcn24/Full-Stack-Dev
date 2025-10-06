@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+
+    <style>
+        .container{
+            height: 80%;
+            background-color: rgb(255, 255, 255);
+            display: flex;
+            /* flex-direction: column; */
+            gap: 10px;
+              padding: 20px;
+        }
+        .box1{
+           
+          text-align: center;
+            flex: 1;
+            color: rgb(243, 238, 238);
+            background-color: rgb(162, 117, 117);
+            padding:9px;
+
+        }
+        .box2{
+           
+          text-align: center;
+            flex: 2;
+            color: rgb(243, 238, 238);
+            background-color: rgb(159, 58, 58);
+            padding:9px;
+
+        }
+         .box3{
+           
+          text-align: center;
+            flex: 3;
+            color: rgb(243, 238, 238);
+            background-color: rgb(234, 17, 17);
+            padding:9px;
+
+        }
+         .box4{
+           
+          text-align: center;
+            flex: 4;
+            color: rgb(243, 238, 238);
+            background-color: rgb(111, 40, 40);
+            padding:9px;
+
+        }
+        .grid-container{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            grid-template-rows: repeat(3,200px);
+            gap: 10px;
+            background-color: aqua;
+            padding: 10px;
+        }
+        .grid-item{
+            background-color: teal;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">box 1</div>
+        <div class="box2">box 2</div>
+        <div class="box3">box 3</div>
+        <div class="box3">box 3</div>
+
+
+    </div>
+    <div class="grid-container">
+        <div class="grid-item">box1</div>
+        <div class="grid-item">box2</div>
+        <div class="grid-item">box3</div>
+    </div>
+    
+</body>
+</html>

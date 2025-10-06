@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.extbox{
+align-items: center;
+border: 1px solid rgb(255, 255, 255);
+width: 500px;
+height:500px;
+background-color: white;
+margin-top: 100px;
+border-radius: 20px;
+
+}
+body{
+    background-color: rgb(155, 153, 153)  ;
+}
+.main{
+    margin: 20px;
+    margin-right: 200px;
+    margin-left: 15px;
+    background-color:rgb(155, 153, 153) ;
+    width: 94%;
+    height: 80px;
+    align-items: center;
+    border-radius: 10px;
+}
+.grid-container{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(4,80px);
+            gap: 10px;
+            background-color: #fefefe;
+            padding: 10px;
+        }
+        .grid-item{
+            background-color: teal;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            font-size: 20px;
+        }
+        .grid-item1{
+            background-color: rgb(237, 101, 10);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+             font-size: 20px;
+        }
+        .grid-item1:hover{
+            background-color: rgb(39, 230, 211);
+            color: rgb(27, 14, 14);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+             font-size: 20px;
+        }
+        .grid-item:hover{
+            background-color: rgb(28, 208, 28);
+            color: rgb(27, 14, 14);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+             font-size: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <center>
+    <div class="extbox">
+        <div class="main"></div>
+        <div class="grid-container">
+            <div class="grid-item">9</div>
+            <div class="grid-item">8</div>
+            <div class="grid-item">7</div>
+            <div class="grid-item1">*</div>
+            <div class="grid-item">6</div>
+            <div class="grid-item">5</div>
+            <div class="grid-item">4</div>
+            <div class="grid-item1">+</div>
+            <div class="grid-item">3</div>
+            <div class="grid-item">2</div>
+            <div class="grid-item">1</div>
+            <div class="grid-item1">-</div>
+            <div class="grid-item">0</div>
+            <div class="grid-item"1>=</div>
+            <div class="grid-item">/</div>
+            <div class="grid-item1">AC</div>
+        </div>
+
+    </div></center>
+   
+</body>
+</html>
